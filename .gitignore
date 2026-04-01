@@ -1,0 +1,38 @@
+# WordPress theme development
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# Build artifacts
+dist/
+.cache/
+.sass-cache/
+
+# Environment and IDE
+.env
+.env.local
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Package managers
+package-lock.json
+yarn.lock
+composer.lock
+
+# Compiled CSS (source maps)
+*.css.map
